@@ -105,6 +105,8 @@ function CheckoutPage() {
           id="phone"
           name="phone"
           type="tel"
+          inputMode="numeric"
+          placeholder="01012345678"
           autoComplete="tel"
           value={address.phone}
           onChange={handleChange}
