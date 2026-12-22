@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Purifying Cleanser",
+    "description": "A pH-balanced daily cleanser with botanical extracts. It cleans deeply without stripping the skin, leaving a fresh complexion. 400 ml. Made in Egypt.",
+    "price": 280,
+    "stock": 40,
+    "category": "Cleanser",
+    "image": "/uploads/1797450375591-879520351.jpg"
+  },
+  {
+    "name": "Vitamin C Booster",
+    "description": "A radiance serum with vitamin C that helps dull skin look brighter and more even. Use it in the morning before sunscreen. 30 ml.",
+    "price": 380,
+    "stock": 34,
+    "category": "Serums & Treatments",
+    "image": "/uploads/1797450390244-689738392.jpg"
+  },
+  {
+    "name": "Hybrid Cleansing Balm",
+    "description": "A rich balm that melts away makeup, sunscreen and daily impurities. It purifies and hydrates in one step, so skin feels clean and soft.",
+    "price": 320,
+    "stock": 30,
+    "category": "Cleanser",
+    "image": "/uploads/1797450585270-297929897.jpg"
+  },
+  {
+    "name": "Niacinamide & Zinc PCA Serum",
+    "description": "A lightweight serum with niacinamide and zinc PCA, made for oily and combination skin. It helps skin look smoother, clearer and less shiny.",
+    "price": 450,
+    "stock": 20,
+    "category": "Serums & Treatments",
+    "image": "/uploads/1797450623546-52729123.jpg"
+  },
+  {
+    "name": "Botanical Treatment Booster",
+    "description": "concentrated blend of botanical extracts for tired-looking skin. Use a few drops alone or before your moisturizer for extra care.",
+    "price": 360,
+    "stock": 25,
+    "category": "Serums & Treatments",
+    "image": "/uploads/1797450658677-536950085.jpg"
+  },
+  {
+    "name": "Night Recovery Cream",
+    "description": "A rich overnight cream that supports the skin barrier while you sleep. Wake up to skin that feels soft, rested and nourished.",
+    "price": 450,
+    "stock": 15,
+    "category": "Moisturizers & Mists",
+    "image": "/uploads/1797450695575-523482204.jpg"
+  },
+  {
+    "name": "Sunscreen SPF 50",
+    "description": "A breathable daily sunscreen with broad spectrum SPF 50 protection. Water resistant for 80 minutes. 100 ml.",
+    "price": 400,
+    "stock": 59,
+    "category": "Sun Care",
+    "image": "/uploads/1797450735255-487084800.jpg"
+  },
+  {
+    "name": "Brightening Body Lotion",
+    "description": "A smooth daily lotion with a botanical complex for soft, hydrated and more even-looking skin. 500 ml.",
+    "price": 270,
+    "stock": 40,
+    "category": "Body Care",
+    "image": "/uploads/1797510161161-898168544.jpg"
+  },
+  {
+    "name": "Soothing Aloe & Botanical Gel",
+    "description": "A cooling multi-use gel with a 99% aloe vera complex. It soothes and moisturizes skin after sun and in humid weather. 500 ml. Made in Egypt.",
+    "price": 250,
+    "stock": 50,
+    "category": "Body Care",
+    "image": "/uploads/1797509874612-664240573.jpg"
+  },
+  {
+    "name": "High-Protection Sunscreen SPF 50",
+    "description": "A large family-size sunscreen with UVA and UVB protection. Water resistant for 80 minutes. 500 ml. Made in Egypt.",
+    "price": 480,
+    "stock": 25,
+    "category": "Sun Care",
+    "image": "/uploads/1797509914688-499620865.jpg"
+  },
+  {
+    "name": "Mineral Sunscreen Stick",
+    "description": "An easy-to-carry mineral sunscreen stick with a non-greasy finish. Broad spectrum and water resistant for 80 minutes. Made with local ingredients.",
+    "price": 260,
+    "stock": 44,
+    "category": "Sun Care",
+    "image": "/uploads/1797510197870-272950942.jpg"
+  },
+  {
+    "name": "Refreshing Face Mist",
+    "description": "A light mist with botanical water that hydrates and calms skin at any time of day. For all skin types. 150 ml.",
+    "price": 180,
+    "stock": 57,
+    "category": "Moisturizers & Mists",
+    "image": "/uploads/1797509992322-158576368.jpg"
+  },
+  {
+    "name": "Anti-Pollution Moisturizer",
+    "description": "A daily moisturizer that gives deep hydration and helps protect skin from city dust and dry air. 473 ml.",
+    "price": 340,
+    "stock": 38,
+    "category": "Moisturizers & Mists",
+    "image": "/uploads/1797510080225-897126400.jpg"
+  },
+  {
+    "name": "Spot Treatment Booster",
+    "description": "A targeted gel for acne-prone skin. The narrow tip lets you apply a small amount exactly where you need it.",
+    "price": 220,
+    "stock": 48,
+    "category": "Serums & Treatments",
+    "image": "/uploads/1797510142797-832698118.jpg"
+  },
+  {
+    "name": "Gentle Oat & Desert Honey Foaming Wash",
+    "description": "A mild morning foaming cleanser formulated with soothing oat and desert honey to gently lift overnight oils and impurities without stripping your skin barrier. Leaves skin calm, soft, and balanced.",
+    "price": 400,
+    "stock": 45,
+    "category": "Cleanser",
+    "image": "/uploads/1797855721614-188625835.jpg"
+  },
+  {
+    "name": "Tinted Mineral Sunscreen",
+    "description": "A sheer, lightweight broad-spectrum SPF 50 mineral sunscreen with a subtle tint for a smooth, no-white-cast finish. Designed to protect against UVA/UVB rays while evening out skin tone for daily wear.",
+    "price": 430,
+    "stock": 35,
+    "category": "Sun Care",
+    "image": "/uploads/1797855675579-903382775.jpg"
+  },
+  {
+    "name": "Nourishing Hand & Cuticle Balm",
+    "description": "A rich, travel-friendly balm infused with desert botanicals to soften dry hands and condition cuticles. Provides intense barrier care in a compact 30 g tin for on-the-go hydration.",
+    "price": 170,
+    "stock": 60,
+    "category": "Body Care",
+    "image": "/uploads/1797855649854-969288471.jpg"
+  },
+  {
+    "name": "Micellar Botanical Cleansing Water",
+    "description": "A gentle, no-rinse botanical micellar water that effortlessly sweeps away daily dust, pollution, and light SPF. Refreshes and purifies skin without leaving a sticky residue. 400 ml / 13.5 fl oz.",
+    "price": 250,
+    "stock": 34,
+    "category": "Cleanser",
+    "image": "/uploads/1797855633572-895525181.jpg"
+  },
+  {
+    "name": "Balancing Rosewater & Electrolyte Toner Mist",
+    "description": "A refreshing hydrating prep mist formulated with rosewater and electrolytes to calm, rebalance, and bridge the gap between cleansing and serum application. Leaves skin dewy and primed for absorption. 100 ml / 3.4 fl oz.",
+    "price": 250,
+    "stock": 18,
+    "category": "Moisturizers & Mists",
+    "image": "/uploads/1797855616288-94724777.jpg"
+  },
+  {
+    "name": "Barrier Repair Sleeping Mask",
+    "description": "A heavier weekly overnight treatment designed to pair with your Night Recovery Cream. Deeply cushions, replenishes, and seals in moisture while you sleep so skin wakes up calmer, softer, and more resilient. 50 ml / 1.7 fl oz.",
+    "price": 460,
+    "stock": 30,
+    "category": "Moisturizers & Mists",
+    "image": "/uploads/1797855603336-300174600.jpg"
+  },
+  {
+    "name": "Lip Balm SPF 30",
+    "description": "A nourishing broad-spectrum SPF 30 lip balm designed to shield delicate lips from sun exposure, dry winds, and dehydration without a heavy cast. Smooths and conditions in a compact 15 g jar.",
+    "price": 160,
+    "stock": 25,
+    "category": "Sun Care",
+    "image": "/uploads/1797855591992-318613873.jpg"
+  },
+  {
+    "name": "Postman Test Cream",
+    "description": "Made in Postman",
+    "price": 250,
+    "stock": 9,
+    "category": "Postman Category Edited",
+    "image": "/uploads/1797915208754-518529347.jpg"
+  }
+]
