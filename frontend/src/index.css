@@ -970,12 +970,8 @@ a {
   }
 }
 
-/* Very small phones: the search icon hides, Shop is in the ☰ menu */
+/* Very small phones: a smaller logo name */
 @media (max-width: 380px) {
-  .nav-search {
-    display: none;
-  }
-
   .nav-brand span {
     font-size: 16px;
   }
