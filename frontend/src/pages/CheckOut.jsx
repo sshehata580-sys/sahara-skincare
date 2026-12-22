@@ -48,7 +48,7 @@ function CheckoutPage() {
         <p>
           We will deliver to {order.shippingAddress.address}, {order.shippingAddress.city}.
         </p>
-        <Link to="/shop">Continue shopping</Link>
+        <Link to="/shop" className="button-main">Continue shopping</Link>
       </div>
     );
   }
@@ -58,14 +58,14 @@ function CheckoutPage() {
       <div className="checkout-page">
         <h1>Checkout</h1>
         <p>Your cart is empty.</p>
-        <Link to="/shop">Go to the shop</Link>
+        <Link to="/shop" className="button-main">Go to the shop</Link>
       </div>
     );
   }
 
   return (
     <div className="checkout-page">
-      <Link to="/cart">Back to cart</Link>
+      <Link to="/cart" className="back-link">← Back to cart</Link>
       <h1>Checkout</h1>
 
       <section className="order-summary">

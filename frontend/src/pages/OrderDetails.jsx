@@ -40,7 +40,7 @@ function OrderDetailsPage() {
 
   return (
     <div className="orders-page">
-      <Link to="/orders">Back to my orders</Link>
+      <Link to="/orders" className="back-link">← Back to my orders</Link>
       <h1>Order details</h1>
 
       {error && <p className="error-msg" role="alert">{error}</p>}

@@ -1412,17 +1412,16 @@ a {
 
 .cart-links {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 12px;
   margin-top: 16px;
 }
 
-.cart-links button {
-  border: none;
-  background: transparent;
-  color: var(--text-soft);
-  font: inherit;
-  text-decoration: underline;
-  cursor: pointer;
+/* An outline button that turns red on hover, for "Clear cart" */
+.button-danger:hover {
+  border-color: var(--danger);
+  color: var(--danger);
 }
 
 /* The order summary on the right */
@@ -1504,10 +1503,26 @@ a {
 
 /* ---------- Categories management page ---------- */
 /* The orders and products pages use these styles too */
+/* The small "back" buttons at the top of pages */
 .back-link {
-  display: inline-block;
-  margin-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
   font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .categories-header h1 {

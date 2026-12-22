@@ -89,8 +89,8 @@ function CartPage() {
           </ul>
 
           <div className="cart-links">
-            <Link to="/shop">← Continue shopping</Link>
-            <button type="button" onClick={() => dispatch({ type: "CLEAR" })}>
+            <Link to="/shop" className="button-outline">← Continue shopping</Link>
+            <button type="button" className="button-outline button-danger" onClick={() => dispatch({ type: "CLEAR" })}>
               Clear cart
             </button>
           </div>

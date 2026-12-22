@@ -91,7 +91,7 @@ function HomePage() {
         )}
 
         <p className="home-more">
-          <Link to="/shop">See all products</Link>
+          <Link to="/shop" className="button-outline">See all products</Link>
         </p>
       </section>
     </div>

@@ -23,7 +23,7 @@ function ProductPage() {
 
   return (
     <div className="product-page">
-      <Link to="/shop">Back to the shop</Link>
+      <Link to="/shop" className="back-link">← Back to the shop</Link>
 
       {error && <p className="error-msg" role="alert">{error}</p>}
       {!product && !error && <p>Loading...</p>}
