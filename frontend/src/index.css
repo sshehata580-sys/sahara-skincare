@@ -2193,3 +2193,7 @@ a {
   margin: 0 0 28px;
   color: var(--text-soft);
 }
+/* My orders: the message when there are no orders yet */
+.orders-empty {
+  margin: 0 0 16px;
+}
