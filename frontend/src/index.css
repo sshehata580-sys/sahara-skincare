@@ -1193,17 +1193,9 @@ a {
   padding: 14px;
 }
 
-/* The category becomes a small label on the photo */
+/* The home page cards don't show the category */
 .home-page .product-category {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  margin: 0;
-  padding: 3px 9px;
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--text);
-  font-size: 12px;
+  display: none;
 }
 
 .home-page .product-card h2 {
