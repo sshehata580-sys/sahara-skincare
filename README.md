@@ -4,7 +4,7 @@ A full-stack MERN online shop for desert-friendly skincare. Customers can browse
 
 **Advanced Programming – 12th Project**
 
-- **Demo video:** <paste your video link here>
+
 - **Postman collection:** [`postman/Sahara-Skincare.postman_collection.json`](postman/Sahara-Skincare.postman_collection.json)
 
 ## Tech stack
